@@ -21,7 +21,7 @@
     "license": "MIT",
     "type": "module",
     "dependencies": {
-        "jsdom": "^25.0.0",
+        "jsdom": "^31.3.0",
         "node-fetch": "^3.3.2",
         "puppeteer": "^23.3.0"
     }
